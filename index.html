@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Kebun Cinta</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Kebun bercahaya"></canvas>
+
+<div class="screen on" id="login">
+  <div class="hearts" aria-hidden="true"><i style="--x:8%;--d:0s">💖</i><i style="--x:24%;--d:2.2s">💗</i><i style="--x:41%;--d:4.1s">💕</i><i style="--x:58%;--d:1.2s">💘</i><i style="--x:74%;--d:3.3s">💖</i><i style="--x:90%;--d:5.2s">💗</i></div>
+  <div class="split">
+    <div class="hero">
+      <div class="logo" aria-hidden="true"><span class="emo fl">🌸</span><span class="emo h">💖</span><span class="emo fl">🌷</span></div>
+      <h1 class="ty title" data-t="Kebun Cinta"></h1>
+      <p class="ty sub" data-t="Berani mencoba tantangan seberapa banyak Titi mencintai Kak Ichii??"></p>
+    </div>
+    <div class="side">
+      <form class="card" id="loginForm" autocomplete="off">
+        <p class="ty note" data-t="🔒 Game ini khusus Siti Atikah Suri. Hanya Siti Atikah Suri yang bisa menjawab pertanyaan ini."></p>
+        <div class="qbox"><small>Jawab soal ini dulu</small><div class="q" id="q">0 + 0 = ?</div></div>
+        <label for="pw" class="sr">Jawaban</label>
+        <input id="pw" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="jawabanmu" required>
+        <button class="go" type="submit">Masuk ke kebun</button>
+      </form>
+      <div class="err" id="err" role="alert"></div>
+    </div>
+  </div>
+</div>
+
+<div class="screen" id="win">
+  <div class="hearts" aria-hidden="true"><i style="--x:12%;--d:0s">💕</i><i style="--x:30%;--d:1.4s">💘</i><i style="--x:50%;--d:3s">💖</i><i style="--x:70%;--d:.7s">💗</i><i style="--x:88%;--d:2.4s">💕</i></div>
+  <div class="winwrap">
+    <div class="card">
+      <h1 class="ty" id="wt" data-t=""></h1>
+      <div class="bigh" aria-hidden="true"><span class="emo h">💖</span><span class="emo h">💗</span><span class="emo h">💕</span></div>
+      <button class="go" id="next">Tambah cintanya</button>
+    </div>
+    <p class="ty outq" id="wp" data-t=""></p>
+  </div>
+</div>
+
+<div class="hud" id="hud" hidden>
+  <div class="count" id="count">Cinta x0</div>
+  <div class="row">
+    <button class="ib" id="snd" aria-label="Suara" title="Suara">🔊</button>
+    <button class="ib" id="logout" aria-label="Keluar" title="Keluar">⏻</button>
+  </div>
+</div>
+<div id="msg" role="status"></div>
+<div class="tools" id="tools" hidden>
+  <button class="tool on" data-t="air" aria-pressed="true"><b>💧</b><span>Air</span><i><u></u></i></button>
+  <button class="tool" data-t="pupuk" aria-pressed="false"><b><svg viewBox="0 0 24 24" width="28" height="28"><path d="M5 3l2 1.5L9 3l2 1.5L13 3l2 1.5L17 3l2 1.5V21H5z" fill="#43b86a" stroke="#e8ffe9" stroke-width="1.5" stroke-linejoin="round"/><rect x="7.5" y="9" width="9" height="8" rx="1.5" fill="#fff8d6"/><path d="M12 15.5v-4" stroke="#2d8a4c" stroke-width="1.4"/><path d="M12 13c0-2 2-3 3.4-3 0 1.6-1 3-3.4 3zM12 14c0-1.6-1.6-2.4-2.8-2.4 0 1.3.8 2.4 2.8 2.4z" fill="#2d8a4c"/></svg></b><span>Saset Pupuk</span><i><u></u></i></button>
+  <button class="tool" data-t="hama" aria-pressed="false"><b>🧴</b><span>Pestisida</span><i><u></u></i></button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
